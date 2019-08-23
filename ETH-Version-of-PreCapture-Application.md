@@ -1,6 +1,6 @@
 ### Changes to PreCapture Application
 
-Some changes have been made to produce a custom version of the PreCapture Application for the ETH version. These changes have been tested and approved, and are used in production by the ETH Entomological Collection for label printing.
+Some changes have been made to produce a custom ETH version of the PreCapture Application to suit the needs of the ETH Entomological Collection. These changes have been tested and approved, and are used in production by the ETH Entomological Collection for label printing.
 
 1. Taxon Barcode Label Fields
 The following fields are “Darwin Core” fields that are be displayed in this order on the “Fields” screen of the ETH PreCaptureApp. The Harvard PreCaptureApp had different fields. This required changing an XML file that is inside the jar, and also changing the Java code where necessary.
